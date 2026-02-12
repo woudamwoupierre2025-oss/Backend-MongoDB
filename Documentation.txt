@@ -1,0 +1,24 @@
+1) initialiser le projet 
+	 npm init
+
+2)  npm i express dotenv mongoose nodemon
+
+	npm i = npm install
+	express = Sert à créer des serveurs web et des API
+	dotenv = Permet de stocker des données sensibles dans un fichier .env
+	mongoose = Sert à connecter Node.js à MongoDB
+	nodemon = Redémarre automatiquement le serveur quand tu modifies le code
+
+3)	modifier le fichier package.json en 
+	"scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+   /// "server": "nodemon ./backend/server.js"/// pour qu'il reconnais le npm run server
+  },
+
+			******************************** Insatllation terminer ****************************************** 
+
+4) Telecharge postman 
+	Il sert à envoyer des requêtes HTTP vers un serveur et à voir la réponse.  
+
+
+Mon mot de pass de MongoDB EST : mammouthe2025    
